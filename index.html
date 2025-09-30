@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testes JS</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #000000; 
+            color: #f0f0f0; 
+            margin: 0;
+            padding: 20px;
+        }
+
+        .main-container {
+            max-width: 700px;
+            margin: 0 auto; 
+        }
+
+        h1 {
+            text-align: center;
+            font-weight: 300; 
+            color: #ccc;
+            border-bottom: 1px solid #333;
+            padding-bottom: 20px;
+        }
+        
+        /* Cada exercício é agora uma seção simples */
+        .exercise-section {
+            padding: 30px 0;
+            border-bottom: 1px solid #333; 
+        }
+
+        h2 {
+            margin-top: 0;
+            font-weight: 400;
+        }
+        
+        .input-group {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        input[type="number"], input[type="text"], input[type="password"], button {
+            background-color: transparent;
+            border: 1px solid #555;
+            color: #f0f0f0;
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 16px;
+        }
+
+        input {
+            flex-grow: 1;
+        }
+        
+        input::placeholder { color: #666; }
+        
+        button {
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        button:hover {
+            background-color: #f0f0f0;
+            color: #000;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #111; 
+            border-radius: 6px;
+            min-height: 48px;
+            font-family: monospace; 
+            font-size: 16px;
+            word-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <h1>Testes JavaScript</h1>
+
+        <div class="exercise-section">
+            <h2>1. Verificador Positivo/Negativo</h2>
+            <div class="input-group">
+                <input type="number" id="ex1-numero" placeholder="Digite um número">
+                <button id="ex1-btn">Verificar</button>
+            </div>
+            <div id="ex1-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>2. Verificar Maioridade</h2>
+            <div class="input-group">
+                <input type="number" id="ex2-idade" placeholder="Digite a idade">
+                <button id="ex2-btn">Verificar</button>
+            </div>
+            <div id="ex2-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>3. Contagem Progressiva (1 a 10)</h2>
+            <button id="ex3-btn" style="width: 100%;">Iniciar Contagem</button>
+            <div id="ex3-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>4. Tabuada</h2>
+            <div class="input-group">
+                <input type="number" id="ex4-numero" placeholder="Tabuada do número...">
+                <button id="ex4-btn">Calcular</button>
+            </div>
+            <div id="ex4-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>5. Contagem Regressiva (10 a 1)</h2>
+            <button id="ex5-btn" style="width: 100%;">Iniciar Contagem</button>
+            <div id="ex5-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>6. Simulação de Senha</h2>
+            <div class="input-group">
+                <input type="password" id="ex6-senha" placeholder="A senha é '1234'">
+                <button id="ex6-btn">Login</button>
+            </div>
+            <div id="ex6-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>7. Soma de Dois Números</h2>
+            <div class="input-group">
+                <input type="number" id="ex7-num1" placeholder="Primeiro número">
+                <input type="number" id="ex7-num2" placeholder="Segundo número">
+                <button id="ex7-btn">Somar</button>
+            </div>
+            <div id="ex7-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>8. Verificar se é Par</h2>
+            <div class="input-group">
+                <input type="number" id="ex8-numero" placeholder="Digite um número">
+                <button id="ex8-btn">Verificar</button>
+            </div>
+            <div id="ex8-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>9. Somar até N</h2>
+            <div class="input-group">
+                <input type="number" id="ex9-limite" placeholder="Somar até o número...">
+                <button id="ex9-btn">Somar</button>
+            </div>
+            <div id="ex9-resultado" class="result"></div>
+        </div>
+        <div class="exercise-section">
+            <h2>10. Verificar se é Primo</h2>
+            <div class="input-group">
+                <input type="number" id="ex10-numero" placeholder="Digite um número">
+                <button id="ex10-btn">Verificar</button>
+            </div>
+            <div id="ex10-resultado" class="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
